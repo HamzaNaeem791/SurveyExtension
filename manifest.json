@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Survey Auto Filler",
+  "version": "2.1",
+  "description": "Click to auto-fill, submit, and close surveys.",
+  "permissions": ["tabs", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["*://my.kfueit.edu.pk/examination/my_surveys*"],
+      "js": ["button.js"]
+    },
+    {
+      "matches": ["*://survey.kfueit.edu.pk/survey/response/*/questions*"],
+      "js": ["survey.js"]
+    }
+  ]
+}
